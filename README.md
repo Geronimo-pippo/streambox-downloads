@@ -34,3 +34,5 @@ StreamBox è gratuito. Se ti è utile e vuoi contribuire al suo sviluppo, puoi l
 **Indirizzo di ricezione (rete Bitcoin):**
 
 `bc1qsgh2qea8xcw3ah9r4aju3jhyxlnk6m4kdy29xn`
+
+![QR code per donare a StreamBox sulla rete Bitcoin](assets/donazioni-bitcoin.png)
