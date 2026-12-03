@@ -26,3 +26,11 @@ Per lo streaming serve una connessione a Internet. Cataloghi e disponibilità di
 5. Espelli la scheda, inseriscila nel Raspberry spento e collega HDMI e alimentazione. Attendi che compaia la home di StreamBox.
 
 Per configurare il Wi-Fi, apri **Impostazioni → Rete Ethernet e Wi-Fi → Cerca reti Wi-Fi**. Per le limitazioni dell’anteprima, consulta le note della Release scelta.
+
+## Sostieni StreamBox
+
+StreamBox è gratuito. Se ti è utile e vuoi contribuire al suo sviluppo, puoi lasciare una donazione volontaria.
+
+**Indirizzo di ricezione (rete Bitcoin):**
+
+`bc1qsgh2qea8xcw3ah9r4aju3jhyxlnk6m4kdy29xn`
