@@ -1,6 +1,17 @@
 # StreamBox
 
-Immagine di anteprima per **Raspberry Pi 3 B+**.
+**StreamBox è un’app per guardare film, serie TV e canali in diretta sul televisore con un Raspberry Pi 3 B+.** Si avvia dalla microSD e apre direttamente un’interfaccia pensata per la TV. Con un televisore compatibile HDMI-CEC puoi navigare e controllare la riproduzione con il suo telecomando.
+
+## Cosa puoi fare
+
+- **Esplorare film e serie** per raccolte, cercare un titolo e consultare le novità delle piattaforme.
+- **Scoprire titoli in evidenza** nel carosello «Da vedere ora» sulla home.
+- **Guardare la TV in diretta** dalla sezione dedicata.
+- **Gestire la visione** con pausa, avanzamento, scelta di audio e sottotitoli quando disponibili. Puoi salvare titoli in videoteca e riprendere la visione dal punto in cui l’hai lasciata.
+
+Per lo streaming serve una connessione a Internet. Cataloghi e disponibilità dipendono dalle fonti.
+
+## Scarica l’anteprima
 
 - [Scarica l’anteprima 2 (.img.xz, 1,12 GB)](https://github.com/Geronimo-pippo/streambox-downloads/releases/download/v1.1.0-preview.2/streambox-pi3b-plus-public-20261202.img.xz)
 - [Note e checksum SHA-256 dell’anteprima 2](https://github.com/Geronimo-pippo/streambox-downloads/releases/tag/v1.1.0-preview.2)
