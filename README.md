@@ -1,38 +1,40 @@
 # StreamBox
 
-**StreamBox è un’app per guardare film, serie TV e canali in diretta sul televisore con un Raspberry Pi 3 B+.** Si avvia dalla microSD e apre direttamente un’interfaccia pensata per la TV. Con un televisore compatibile HDMI-CEC puoi navigare e controllare la riproduzione con il suo telecomando.
+**StreamBox is a TV app for watching movies, TV series, and live channels on a Raspberry Pi 3 B+.** It boots directly into a TV interface from a microSD card. With an HDMI-CEC compatible TV, you can navigate and control playback using your TV remote.
 
-## Cosa puoi fare
+## Features
 
-- **Esplorare film e serie** per raccolte, cercare un titolo e consultare le novità delle piattaforme.
-- **Scoprire titoli in evidenza** nel carosello «Da vedere ora» sulla home.
-- **Guardare la TV in diretta** dalla sezione dedicata.
-- **Gestire la visione** con pausa, avanzamento, scelta di audio e sottotitoli quando disponibili. Puoi salvare titoli in videoteca e riprendere la visione dal punto in cui l’hai lasciata.
+- Browse movie and TV collections, search for titles, and see recent additions to streaming catalogs.
+- Discover featured titles in the home carousel.
+- Watch live TV from the dedicated section.
+- Pause, seek, and select audio and subtitles when available. Save titles to your library and resume where you left off.
 
-Per lo streaming serve una connessione a Internet. Cataloghi e disponibilità dipendono dalle fonti.
+Streaming requires an internet connection. Catalogs and availability depend on the sources.
 
-## Scarica l’anteprima
+## Download the preview
 
-- [Scarica l’anteprima 2 (.img.xz, 1,12 GB)](https://github.com/Geronimo-pippo/streambox-downloads/releases/download/v1.1.0-preview.2/streambox-pi3b-plus-public-20261202.img.xz)
-- [Note e checksum SHA-256 dell’anteprima 2](https://github.com/Geronimo-pippo/streambox-downloads/releases/tag/v1.1.0-preview.2)
-- [Tutte le Release](https://github.com/Geronimo-pippo/streambox-downloads/releases)
+- [Download Preview 2 (.img.xz, 1.12 GB)](https://github.com/Geronimo-pippo/streambox-downloads/releases/download/v1.1.0-preview.2/streambox-pi3b-plus-public-20261202.img.xz)
+- [Preview 2 release notes and SHA-256 checksum](https://github.com/Geronimo-pippo/streambox-downloads/releases/tag/v1.1.0-preview.2)
+- [All releases](https://github.com/Geronimo-pippo/streambox-downloads/releases)
 
-## Installazione su microSD
+This preview is for the **Raspberry Pi 3 B+**. The app menus are currently in Italian.
 
-1. Scarica il file `.img.xz` dalla Release. In Raspberry Pi Imager puoi selezionarlo direttamente, senza decomprimerlo.
-2. Inserisci nel computer una microSD da almeno **8 GB** (consigliati 16 GB). Salva prima i dati che vuoi conservare: **la scrittura cancella la scheda**.
-3. Apri [Raspberry Pi Imager](https://www.raspberrypi.com/software/). Nella scelta del sistema operativo seleziona **Usa immagine personalizzata** (*Use custom*), poi apri il file `.img.xz`.
-4. Seleziona la microSD come destinazione. Controlla il nome e la capacità del dispositivo, avvia la scrittura e attendi che Imager finisca anche la verifica.
-5. Espelli la scheda, inseriscila nel Raspberry spento e collega HDMI e alimentazione. Attendi che compaia la home di StreamBox.
+## Install on a microSD card
 
-Per configurare il Wi-Fi, apri **Impostazioni → Rete Ethernet e Wi-Fi → Cerca reti Wi-Fi**. Per le limitazioni dell’anteprima, consulta le note della Release scelta.
+1. Download the `.img.xz` file from the release. Raspberry Pi Imager can open it directly.
+2. Insert a microSD card of at least **8 GB** (16 GB recommended). Back up anything you want to keep. **Writing the image erases the card.**
+3. Open [Raspberry Pi Imager](https://www.raspberrypi.com/software/), choose **Use custom** in the operating system picker, and select the downloaded `.img.xz` file.
+4. Select the microSD card as the destination. Double-check the device name and capacity, then wait for Imager to finish writing and verifying.
+5. Eject the card, insert it into the powered-off Raspberry Pi, then connect HDMI and power. Wait for the StreamBox home screen.
 
-## Sostieni StreamBox
+To set up Wi-Fi, open **Impostazioni → Rete Ethernet e Wi-Fi → Cerca reti Wi-Fi** (**Settings → Ethernet and Wi-Fi → Scan for Wi-Fi networks**).
 
-StreamBox è gratuito. Se ti è utile e vuoi contribuire al suo sviluppo, puoi lasciare una donazione volontaria.
+## Support StreamBox
 
-**Indirizzo di ricezione (rete Bitcoin):**
+StreamBox is free to download. If you find it useful and would like to support development, you can make a voluntary donation.
+
+**Receiving address (Bitcoin network)**
 
 `bc1qsgh2qea8xcw3ah9r4aju3jhyxlnk6m4kdy29xn`
 
-![QR code per donare a StreamBox sulla rete Bitcoin](assets/donazioni-bitcoin.png)
+![QR code for donating to StreamBox on the Bitcoin network](assets/donazioni-bitcoin.png)
